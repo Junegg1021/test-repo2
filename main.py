@@ -10,3 +10,4 @@ result3 = num * num2
 
 print("Sum : ", result)
 print("Diff : ", result2)
+print("Product : ", result3)
